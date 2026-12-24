@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{3afad34b-0162-52ed-a9d9-4a4d654b82f4}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{2a7cc1d4-556f-51e9-aebf-d9411e7aff2c}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{ab919db1-7fcc-5650-bb14-ea99d7f588ff}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{6f667310-c1e6-5bb0-86f8-e43a1b0f8bd5}"><labels><label description="部屋名" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{45f0866f-b9df-5275-95c2-c81e63c30f0b}"><labels><label description="メールアドレス" languagecode="1041" /></labels><control id="ya_upn" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_upn" /></cell></row>
+<row><cell id="{d6332a66-34fe-5363-ab2d-38e9a11bf1f9}"><labels><label description="階" languagecode="1041" /></labels><control id="ya_floor" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_floor" /></cell></row>
+<row><cell id="{44860812-baa4-524a-b2f6-ae8561bc25cc}"><labels><label description="形" languagecode="1041" /></labels><control id="ya_shape" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_shape" /></cell></row>
+<row><cell id="{09078536-de5f-5c91-a485-01e418b5f701}"><labels><label description="左の位置" languagecode="1041" /></labels><control id="ya_x" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_x" /></cell></row>
+<row><cell id="{1c76f899-d90a-5b48-9eff-8e5a8fc50589}"><labels><label description="上の位置" languagecode="1041" /></labels><control id="ya_y" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_y" /></cell></row>
+<row><cell id="{44870c05-ade2-5db4-882a-4803e895d475}"><labels><label description="幅" languagecode="1041" /></labels><control id="ya_w" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_w" /></cell></row>
+<row><cell id="{d904bf83-bf6e-544a-a9d2-9c816e2ff7a5}"><labels><label description="高さ" languagecode="1041" /></labels><control id="ya_h" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_h" /></cell></row>
+<row><cell id="{c9fe5291-9bcc-54f8-bcf2-08501e034ba9}"><labels><label description="利用状況" languagecode="1041" /></labels><control id="ya_status" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_status" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
