@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{3ff4b5b4-4eda-5e8a-9154-6722a724850c}" name="MapView 利用者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvReadya_mapfloor" level="Global" />
+    <RolePrivilege name="prvReadya_maproom" level="Global" />
+    <RolePrivilege name="prvReadya_mapuser" level="Global" />
+  </RolePrivileges>
+</Role>

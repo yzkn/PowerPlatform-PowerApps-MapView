@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{0957d47d-b3f4-54f6-b6a8-bb06acd645ed}" name="MapView 管理者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendToya_mapfloor" level="Global" />
+    <RolePrivilege name="prvAppendToya_maproom" level="Global" />
+    <RolePrivilege name="prvAppendToya_mapuser" level="Global" />
+    <RolePrivilege name="prvAppendya_mapfloor" level="Global" />
+    <RolePrivilege name="prvAppendya_maproom" level="Global" />
+    <RolePrivilege name="prvAppendya_mapuser" level="Global" />
+    <RolePrivilege name="prvCreateya_mapfloor" level="Global" />
+    <RolePrivilege name="prvCreateya_maproom" level="Global" />
+    <RolePrivilege name="prvCreateya_mapuser" level="Global" />
+    <RolePrivilege name="prvDeleteya_mapfloor" level="Global" />
+    <RolePrivilege name="prvDeleteya_maproom" level="Global" />
+    <RolePrivilege name="prvDeleteya_mapuser" level="Global" />
+    <RolePrivilege name="prvReadya_mapfloor" level="Global" />
+    <RolePrivilege name="prvReadya_maproom" level="Global" />
+    <RolePrivilege name="prvReadya_mapuser" level="Global" />
+    <RolePrivilege name="prvWriteya_mapfloor" level="Global" />
+    <RolePrivilege name="prvWriteya_maproom" level="Global" />
+    <RolePrivilege name="prvWriteya_mapuser" level="Global" />
+  </RolePrivileges>
+</Role>

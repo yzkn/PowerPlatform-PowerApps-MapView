@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{a8e66a0f-998e-5c73-84a8-b1d49e76e359}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{6a929b6b-f1b6-595e-ab03-4c62c9e56d77}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{5cc7448d-1dae-563c-9cad-f1546de9d311}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{53c5e7d8-2971-5923-92b1-6b1e7d150e84}"><labels><label description="表示名" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{049ecb18-050c-5c7b-9376-660a19fad26d}"><labels><label description="メールアドレス" languagecode="1041" /></labels><control id="ya_upn" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_upn" /></cell></row>
+<row><cell id="{fe88db2e-a6c2-55fc-92b9-6b54c74b9620}"><labels><label description="階" languagecode="1041" /></labels><control id="ya_floor" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_floor" /></cell></row>
+<row><cell id="{21629709-a53b-5ad4-aa25-523a252b5797}"><labels><label description="緯度" languagecode="1041" /></labels><control id="ya_lat" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_lat" /></cell></row>
+<row><cell id="{221765f6-e220-5177-8ab3-ab82b7508a21}"><labels><label description="経度" languagecode="1041" /></labels><control id="ya_lon" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_lon" /></cell></row>
+<row><cell id="{d158ac6f-9c3f-5533-a5cb-a291628eeac2}"><labels><label description="在席状況" languagecode="1041" /></labels><control id="ya_status" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_status" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
